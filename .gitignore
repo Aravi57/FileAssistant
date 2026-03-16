@@ -1,0 +1,5 @@
+bin/
+obj/
+.dotnet/
+temp-build/
+temp-build-simple/
